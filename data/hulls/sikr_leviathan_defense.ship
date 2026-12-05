@@ -14,7 +14,7 @@
   "builtInMods": [
     "reduced_explosion",
     "always_detaches",
-	"ML_enhancedModuleArmor"
+    "ML_enhancedModuleArmor"
   ],
   "builtInWeapons": {
     "WS0001": "sikr_defense_horn_logic"
@@ -32,9 +32,7 @@
   ],
   "engineSlots": [],
   "bounds": [
-    -37, -43,
-    -43, -61,
-    -69, -74,
+    -13, -55.5,
     -39, -79,
     -6, -146,
     -7, -180,
@@ -54,9 +52,6 @@
     -7, 180,
     -6, 146,
     -39, 79,
-    -69, 74,
-    -43, 61,
-    -37, 43,
-    -42, -0
+    -13, 55.5
   ]
 }

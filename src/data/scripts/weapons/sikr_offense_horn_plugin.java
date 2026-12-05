@@ -17,6 +17,8 @@ import org.magiclib.util.MagicUI;
 
 public class sikr_offense_horn_plugin implements EveryFrameWeaponEffectPlugin{
 
+    private final String ML_MODULE_DEAD = "module_dead";
+
     private boolean runOnce=false;
     private ShipAPI ship;
     private ShipAPI parent;
@@ -37,7 +39,7 @@ public class sikr_offense_horn_plugin implements EveryFrameWeaponEffectPlugin{
             MagicUI.drawInterfaceStatusBar(parent, ship.getHitpoints() / ship.getMaxHitpoints(), null, null, 0, "HORN", (int) ship.getHitpoints());
         }
 
-        if (engine.isPaused() || parent == null) return;
+        if (engine.isPaused() || parent == null  || (ship.hasTag(ML_MODULE_DEAD) && !ship.isAlive())) return;
 
         ship.getVelocity().set(parent.getVelocity());
 
